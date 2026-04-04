@@ -37,9 +37,9 @@ medical equipment, personnel, and clothing.
 ---
 
 ## Project Structure
-report/     → Final report
-data/       → Transportation datasets
-model/      → Solver optimization model
+- report/     → Final report
+- data/       → Transportation datasets
+- model/      → Solver optimization model
 
 ---
 
